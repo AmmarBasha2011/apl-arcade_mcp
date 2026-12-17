@@ -1,0 +1,20 @@
+{
+  "name": "arcade_mcp",
+  "package": "arcade-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة arcade_mcp للغة APL",
+  "description": "مكتبة arcade_mcp للغة APL. كلمات عربية للغة APL تلف حزمة arcade_cli.",
+  "entry": "arcade_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "arcade-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "arcade_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-arcade_mcp"
+}
