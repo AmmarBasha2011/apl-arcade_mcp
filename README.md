@@ -1,11 +1,11 @@
-# مكتبة arcade_mcp للغة APL
+# مكتبة arcade_cli للغة APL
 
-مكتبة arcade_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `arcade_cli`.
+مكتبة arcade_cli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `arcade_cli`.
 
 ## التثبيت
 
 ```
-عمار مكتبة تحميل arcade_mcp
+عمار مكتبة تحميل arcade_cli
 ```
 
 أو من داخل مشروعك:
