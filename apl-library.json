@@ -3,12 +3,13 @@
   "package": "arcade-mcp",
   "version": "1.0.0",
   "title": "مكتبة arcade_cli للغة APL",
-  "description": "مكتبة arcade_cli للغة APL. كلمات عربية للغة APL تلف حزمة arcade_cli.",
+  "description": "مكتبة arcade_cli للغة APL. كلمات عربية للغة APL تلف حزمة arcade_cli. arcade-cli (~) is ours, not upstream's: the row installed nothing and its module comes from this distribution.",
   "entry": "arcade_mcp_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "arcade-mcp"
+    "arcade-mcp",
+    "arcade-cli"
   ],
   "libraries": [],
   "keywords": [
