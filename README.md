@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة arcade_cli للغة APL
 
 مكتبة arcade_cli للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `arcade_cli`.
